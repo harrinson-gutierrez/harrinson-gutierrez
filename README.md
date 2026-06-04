@@ -113,12 +113,12 @@ const harrinson = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=harrinson-gutierrez&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&title_color=2C9CDB&icon_color=2C9CDB&text_color=c9d1d9&bg_color=0d1117" alt="github stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harrinson-gutierrez&layout=compact&hide_border=true&title_color=2C9CDB&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harrinson-gutierrez&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="github stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harrinson-gutierrez&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&cache_seconds=86400" alt="top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=harrinson-gutierrez&hide_border=true&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB&background=0d1117&stroke=2C9CDB&sideLabels=c9d1d9&dates=8b949e&sideNums=c9d1d9&currStreakNum=c9d1d9&titles=c9d1d9" alt="streak stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=harrinson-gutierrez&hide_border=true&theme=tokyonight" alt="streak stats"/>
 
 </div>
 
